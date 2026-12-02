@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101216">
+  <meta name="description" content="OPTIMUS JX: convierte tu entrenamiento en una misión diaria.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>OPTIMUS JX</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">JX</span><div><b>OPTIMUS <em>JX</em></b><small>TRAINING SYSTEM</small></div></div>
+    <div class="level"><span id="rank">RECLUTA</span><b id="xp">0 XP</b></div>
+  </header>
+
+  <main>
+    <section class="hero panel">
+      <div class="eyebrow">SISTEMA ACTIVO · <span id="today"></span></div>
+      <h1>Tu próxima<br><em>misión empieza hoy.</em></h1>
+      <p>Disciplina primero. Resultados después.</p>
+      <div class="stats">
+        <div><strong id="streak">0</strong><small>RACHA 🔥</small></div>
+        <div><strong id="done">0</strong><small>MISIONES</small></div>
+        <div><strong id="level">1</strong><small>NIVEL</small></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><div><span class="eyebrow">PLAN DE HOY</span><h2 id="dayTitle">Misión diaria</h2></div><span class="tag" id="dayTag">JX-01</span></div>
+      <p id="dayFocus" class="muted"></p>
+      <div id="exerciseList" class="exercise-list"></div>
+      <button id="completeBtn" class="primary">✓ COMPLETAR MISIÓN (+50 XP)</button>
+      <p id="completeMsg" class="notice" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><div><span class="eyebrow">ARSENAL</span><h2>Biblioteca de ejercicios</h2></div></div>
+      <p class="muted">Abre tutoriales para aprender la técnica correcta.</p>
+      <div id="library" class="library"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><div><span class="eyebrow">SEGUIMIENTO</span><h2>Estadísticas</h2></div></div>
+      <div class="progress-wrap"><div class="progress-label"><span>Progreso al siguiente nivel</span><b id="progressText">0 / 100 XP</b></div><div class="bar"><span id="progressBar"></span></div></div>
+      <div class="setting-row"><div><b>Recordatorio</b><small>Te avisará mientras la app esté abierta.</small></div><input id="reminder" type="time" value="06:00"></div>
+      <button id="notifyBtn" class="secondary">ACTIVAR NOTIFICACIONES</button>
+      <button id="resetBtn" class="text-btn">Reiniciar progreso</button>
+      <p class="tiny muted">Tus datos se guardan en este móvil, en este navegador. No usamos cuentas ni bases de datos.</p>
+    </section>
+  </main>
+  <nav class="bottom"><a href="#top" class="active">⌂<small>INICIO</small></a><a href="#library">▤<small>EJERCICIOS</small></a><a href="#stats">◷<small>PROGRESO</small></a></nav>
+  <script src="app.js"></script>
+</body>
+</html>
